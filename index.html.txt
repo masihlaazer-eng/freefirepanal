@@ -1,0 +1,100 @@
+freefire.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Free Fire Download – Official</title>
+<meta name="description" content="Download Free Fire official latest version for Android and iOS">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#0b0b0b;
+    color:white;
+}
+.header{
+    background:#ff9f00;
+    padding:20px;
+    text-align:center;
+}
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+}
+.game-box{
+    background:#1c1c1c;
+    padding:20px;
+    border-radius:8px;
+}
+.game-box img{
+    width:100%;
+    border-radius:8px;
+}
+.btn{
+    display:block;
+    text-align:center;
+    background:#ff9f00;
+    color:black;
+    padding:15px;
+    margin:15px 0;
+    text-decoration:none;
+    font-size:18px;
+    border-radius:6px;
+    font-weight:bold;
+}
+.btn:hover{
+    background:#ffc107;
+}
+.footer{
+    text-align:center;
+    padding:15px;
+    font-size:14px;
+    color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>Free Fire Official Download</h1>
+    <p>Safe • Secure • Latest Version</p>
+</div>
+
+<div class="container">
+    <div class="game-box">
+
+        <img src="https://i.imgur.com/6QZ6FZJ.jpg" alt="Free Fire">
+
+        <h2>About Free Fire</h2>
+        <p>
+            Free Fire ek popular battle royale game hai jo Android aur iOS
+            users ke liye available hai. Is page se aap official download
+            kar sakte hain.
+        </p>
+
+        <!-- OFFICIAL DOWNLOAD LINKS -->
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.dts.freefireth" target="_blank">
+            Download for Android (Google Play)
+        </a>
+
+        <a class="btn" href="https://apps.apple.com/app/garena-free-fire/id1300146617" target="_blank">
+            Download for iOS (App Store)
+        </a>
+
+        <p style="font-size:14px;color:#bbb;">
+            ⚠️ Note: Hum APK files host nahi karte. Ye official & safe download hai.
+        </p>
+
+    </div>
+</div>
+
+<div class="footer">
+    © 2026 Free Fire Fan Page | All Rights Reserved
+</div>
+
+</body>
+</html>
